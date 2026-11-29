@@ -217,7 +217,7 @@
         /* Article Content */
         .article-hero {
             padding: 80px 0;
-            background: linear-gradient(135deg, var(--warm-white) 0%, #F5F5F5 100%);
+            background: linear-gradient(135deg, var(--warm-white) 0%, var(--warm-white) 100%);
         }
 
         .article-title {
@@ -477,7 +477,7 @@
 {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "KI-Strategie Framework für Geschäftstransformation",
+    "headline": "KI-Strategie Framework: von der Werkzeugliste zur Entscheidungsfolge",
     "description": "Bewährtes Framework zur Integration von KI-Technologien in Ihre Geschäftsstrategie. Von der Bewertung bis zur Implementierung mit 28 Jahren Expertise.",
     "url": "https://contraco.de/ai-strategy-framework.html",
     "datePublished": "2025-09-21",
@@ -541,7 +541,7 @@
             "name": "Was verlangt die EU-KI-Verordnung von uns?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Für jedes KI-System Maßnahmen zur KI-Kompetenz der Beschäftigten, für Hochrisikosysteme ab dem 2. Dezember 2027 zusätzlich Risikomanagement, Dokumentation und menschliche Aufsicht. Die Bestandsaufnahme aus Schritt eins ist die Voraussetzung, um zu wissen, welche Pflichten für welches System gelten."
+                "text": "Für jedes KI-System Maßnahmen zur KI-Kompetenz der Beschäftigten, für Hochrisikosysteme ab dem 2. Dezember 2027 zusätzlich Risikomanagement, Dokumentation und menschliche Aufsicht. Die Bestandsaufnahme aus Schritt eins ist die Voraussetzung, um zu wissen, welche Pflichten für welches System gelten. Die Fristen im Einzelnen zeigt Die KI-Verordnung nach dem Digital-Omnibus."
             }
         },
         {
@@ -587,7 +587,7 @@
     "@context": "https://schema.org",
     "@type": "WebPage",
     "url": "https://contraco.de/ai-strategy-framework.html",
-    "name": "KI-Strategie Framework | contraco Premium Transformation Beratung",
+    "name": "KI-Strategie Framework für Unternehmen | contraco",
     "dateModified": "2026-11-29",
     "isPartOf": {
         "@type": "WebSite",
@@ -929,6 +929,13 @@
             });
         })();
     </script>
+<script>
+    window.addEventListener('scroll', function() {
+        const bar = document.querySelector('.header') || document.querySelector('.navbar') || document.querySelector('nav');
+        if (!bar) return;
+        bar.style.boxShadow = window.scrollY > 50 ? '0 2px 20px rgba(0, 0, 0, 0.1)' : '0 2px 10px rgba(0, 0, 0, 0.05)';
+    });
+</script>
 <script>
   window.goatcounter = { path: function(p) { return location.host + p } }
 </script>

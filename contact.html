@@ -55,6 +55,7 @@
     
     <!-- SEO Meta Description -->
     <meta name="description" content="Kontaktieren Sie contraco-Experten zur Diskussion Ihrer Aufgaben. Büros in den USA und weltweit. Antwort innerhalb von 24 Stunden.">
+    <meta name="author" content="contraco">
     <meta name="keywords" content="contraco kontaktieren, Kontakt Transformationsberatung, Beratungsanfrage, digitale Transformation, KI-Strategie, contraco">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://contraco.de/contact.html">
@@ -582,7 +583,7 @@
     "@type": "WebPage",
     "publisher": { "@type": "Organization", "@id": "https://contraco.de/#organization", "name": "contraco GmbH", "url": "https://contraco.de/" },
     "url": "https://contraco.de/contact.html",
-    "name": "contraco kontaktieren | Beginnen Sie Ihre Unternehmenstransformation",
+    "name": "contraco kontaktieren | Transformation starten",
     "dateModified": "2026-11-29",
     "isPartOf": {
         "@type": "WebSite",
@@ -799,6 +800,33 @@
             }
         }
     </script>
+<script>
+    window.addEventListener('scroll', function() {
+        const bar = document.querySelector('.header') || document.querySelector('.navbar') || document.querySelector('nav');
+        if (!bar) return;
+        bar.style.boxShadow = window.scrollY > 50 ? '0 2px 20px rgba(0, 0, 0, 0.1)' : '0 2px 10px rgba(0, 0, 0, 0.05)';
+    });
+</script>
+<script>
+    (function() {
+        const logo = document.getElementById('site-logo');
+        if (!logo) return;
+        const img = logo.querySelector('img');
+        if (!img) return;
+        let retryCount = 0;
+        const maxRetries = 2;
+        function retryLoadLogo() {
+            retryCount++;
+            if (retryCount <= maxRetries) {
+                img.src = img.src.split('?')[0] + '?retry=' + retryCount;
+            } else {
+                logo.classList.add('logo-failed');
+            }
+        }
+        img.addEventListener('error', retryLoadLogo);
+        img.addEventListener('load', function() { logo.classList.remove('logo-failed'); });
+    })();
+</script>
 <script>
   window.goatcounter = { path: function(p) { return location.host + p } }
 </script>

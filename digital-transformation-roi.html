@@ -84,7 +84,7 @@
     {
         "@context": "https://schema.org",
         "@type": "Article",
-        "headline": "ROI der digitalen Transformation: Messung menschlicher und finanzieller Auswirkungen",
+        "headline": "Messung des Transformation ROI",
         "author": {
             "@type": "Person",
             "@id": "https://meltke.com/#person",
@@ -242,7 +242,7 @@
 
         /* Hero Section */
         .hero-section {
-            background: linear-gradient(135deg, var(--deep-charcoal) 0%, #1a1a1a 100%);
+            background: linear-gradient(135deg, var(--deep-charcoal) 0%, var(--deep-charcoal) 100%);
             color: white;
             padding: 100px 0;
             text-align: center;
@@ -727,7 +727,7 @@
 
         /* Footer */
         .footer {
-            background: #1a1a1a;
+            background: var(--deep-charcoal);
             color: var(--warm-gray-light);
             padding: 50px 0 35px;
         }
@@ -1328,23 +1328,23 @@
                     <h2 class="content-title">Best Practices für die Messung</h2>
                     
                     <div class="best-practices">
-                        <div class="practice-card" style="border-left: 4px solid #C00000 !important;">
-                            <h5 class="practice-title" style="color: #C00000 !important;">Balanced-Scorecard-Ansatz</h5>
+                        <div class="practice-card" style="border-left: 4px solid var(--primary-red) !important;">
+                            <h5 class="practice-title" style="color: var(--primary-red) !important;">Balanced-Scorecard-Ansatz</h5>
                             <p class="practice-description">Implementieren Sie Messrahmen, die sowohl quantitative Finanzkennzahlen als auch qualitative Humanfaktoren erfassen. Diese ausgewogene Perspektive gewährleistet umfassendes Verständnis des Transformationswerts und verhindert zu engen Fokus auf finanzielle Metriken allein.</p>
                         </div>
 
-                        <div class="practice-card" style="border-left: 4px solid #C00000 !important;">
-                            <h5 class="practice-title" style="color: #C00000 !important;">Vorlauf- und Nachlaufindikatoren</h5>
+                        <div class="practice-card" style="border-left: 4px solid var(--primary-red) !important;">
+                            <h5 class="practice-title" style="color: var(--primary-red) !important;">Vorlauf- und Nachlaufindikatoren</h5>
                             <p class="practice-description">Kombinieren Sie Vorlaufindikatoren (die zukünftige Leistung vorhersagen) mit Nachlaufindikatoren (die vergangene Leistung messen). Dieser Ansatz ermöglicht proaktive Intervention bei aufkommenden Problemen und gleichzeitige Validierung der Transformationsergebnisse.</p>
                         </div>
 
-                        <div class="practice-card" style="border-left: 4px solid #C00000 !important;">
-                            <h5 class="practice-title" style="color: #C00000 !important;">Kontinuierliches Feedback</h5>
+                        <div class="practice-card" style="border-left: 4px solid var(--primary-red) !important;">
+                            <h5 class="practice-title" style="color: var(--primary-red) !important;">Kontinuierliches Feedback</h5>
                             <p class="practice-description">Etablieren Sie kontinuierliche Feedback-Mechanismen, die schnelle Anpassung basierend auf Messergebnissen ermöglichen. Regelmäßige Überprüfungszyklen schaffen Möglichkeiten zur Optimierung und gewährleisten, dass Transformationsinitiativen anpassungsfähig auf sich entwickelnde Erkenntnisse bleiben.</p>
                         </div>
 
-                        <div class="practice-card" style="border-left: 4px solid #C00000 !important;">
-                            <h5 class="practice-title" style="color: #C00000 !important;">Stakeholder-Engagement</h5>
+                        <div class="practice-card" style="border-left: 4px solid var(--primary-red) !important;">
+                            <h5 class="practice-title" style="color: var(--primary-red) !important;">Stakeholder-Engagement</h5>
                             <p class="practice-description">Involvieren Sie verschiedene Stakeholder im Messentwurf und in der Interpretation. Diese inklusive Herangehensweise gewährleistet, dass Messrahmen relevante Perspektiven erfassen und erhöht die Akzeptanz der Transformationsergebnisse über die Organisation hinweg.</p>
                         </div>
                     </div>
@@ -1519,6 +1519,13 @@
             });
         })();
     </script>
+<script>
+    window.addEventListener('scroll', function() {
+        const bar = document.querySelector('.header') || document.querySelector('.navbar') || document.querySelector('nav');
+        if (!bar) return;
+        bar.style.boxShadow = window.scrollY > 50 ? '0 2px 20px rgba(0, 0, 0, 0.1)' : '0 2px 10px rgba(0, 0, 0, 0.05)';
+    });
+</script>
 <script>
   window.goatcounter = { path: function(p) { return location.host + p } }
 </script>

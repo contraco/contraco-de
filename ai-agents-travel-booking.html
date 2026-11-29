@@ -96,7 +96,7 @@
         "@type": "WebPage",
         "publisher": { "@type": "Organization", "@id": "https://contraco.de/#organization", "name": "contraco GmbH", "url": "https://contraco.de/" },
         "url": "https://contraco.de/ai-agents-travel-booking.html",
-        "name": "Wenn KI-Agenten das Reiseportal ersetzen",
+        "name": "Wenn KI-Agenten das Reiseportal ersetzen | contraco",
         "dateModified": "2026-11-29",
         "isPartOf": {
             "@type": "WebSite",
@@ -134,7 +134,7 @@
                 "name": "Brauchen wir dafür eine Vollmacht des Kunden?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Nach unserer Lesart nein. Ein Softwareagent ist kein Stellvertreter im Sinne des § 164 BGB, die Zurechnung läuft über die vorab gesetzte Konfiguration des Nutzers. Die belastbare Aufgabe ist deshalb, den Willenskorridor sauber zu erfassen, zu versionieren und zu protokollieren, denn an dieser Oberfläche entsteht die Verpflichtung."
+                    "text": "Nach unserer Lesart nein. Ein Softwareagent ist kein Stellvertreter im Sinne des § 164 BGB, die Zurechnung läuft über die vorab gesetzte Konfiguration des Nutzers. Die belastbare Aufgabe ist deshalb, den Willenskorridor sauber zu erfassen, zu versionieren und zu protokollieren, denn an dieser Oberfläche entsteht die Verpflichtung. Die Begründung steht unter Kann ein KI-Agent einen Vertrag schließen?"
                 }
             },
             {
@@ -142,7 +142,7 @@
                 "name": "Was kostet es, jetzt nichts zu tun?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Zunächst nichts, und das ist die Schwierigkeit. Der Verlust tritt nicht als Umsatzeinbruch auf, sondern als sinkender Anteil an agentischen Empfehlungen, den keine Kanalauswertung ausweist. Es gibt keine Absagemitteilung, nur weniger Aufträge, die an andere gehen. Sichtbar wird das erst, wenn der Rückstand strukturell ist, weil Wettbewerber ihre Daten und ihren Kontext bereits aufgebaut haben und dieser Vorsprung sich in Empfehlungen niederschlägt. Die Kosten des Wartens sind deshalb nicht die Kosten des Umbaus in zwei Jahren, sondern die Kosten des Umbaus in zwei Jahren zuzüglich der bis dahin verlorenen Position."
+                    "text": "Zunächst nichts, und das ist die Schwierigkeit. Der Verlust tritt nicht als Umsatzeinbruch auf, sondern als sinkender Anteil an agentischen Empfehlungen, den keine Kanalauswertung ausweist. Es gibt keine Absagemitteilung, nur weniger Aufträge, die an andere gehen. Sichtbar wird das erst, wenn der Rückstand strukturell ist, weil Wettbewerber ihre Daten und ihren Kontext bereits aufgebaut haben und dieser Vorsprung sich in Empfehlungen niederschlägt. Die Kosten des Wartens sind deshalb nicht die Kosten des Umbaus in zwei Jahren, sondern die Kosten des Umbaus in zwei Jahren zuzüglich der bis dahin verlorenen Position. Wo ein Reiseanbieter dabei ansetzt, steht unter Agentic Commerce Beratung, die Haftungsseite unter Agentic Commerce Governance."
                 }
             }
         ]
@@ -464,6 +464,13 @@
             logoImg.addEventListener('load', function() { logo.classList.remove('logo-failed'); });
         })();
     </script>
+    <script>
+    window.addEventListener('scroll', function() {
+        const bar = document.querySelector('.header') || document.querySelector('.navbar') || document.querySelector('nav');
+        if (!bar) return;
+        bar.style.boxShadow = window.scrollY > 50 ? '0 2px 20px rgba(0, 0, 0, 0.1)' : '0 2px 10px rgba(0, 0, 0, 0.05)';
+    });
+</script>
     <script>
       window.goatcounter = { path: function(p) { return location.host + p } }
     </script>

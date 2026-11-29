@@ -76,7 +76,7 @@
     {
         "@context": "https://schema.org",
         "@type": "WebPage",
-        "name": "Impressum",
+        "name": "Impressum | contraco",
         "url": "https://contraco.de/impressum.html",
         "dateModified": "2026-11-29",
         "isPartOf": {
@@ -351,6 +351,26 @@
             });
         });
     </script>
+<script>
+    (function() {
+        const logo = document.getElementById('site-logo');
+        if (!logo) return;
+        const img = logo.querySelector('img');
+        if (!img) return;
+        let retryCount = 0;
+        const maxRetries = 2;
+        function retryLoadLogo() {
+            retryCount++;
+            if (retryCount <= maxRetries) {
+                img.src = img.src.split('?')[0] + '?retry=' + retryCount;
+            } else {
+                logo.classList.add('logo-failed');
+            }
+        }
+        img.addEventListener('error', retryLoadLogo);
+        img.addEventListener('load', function() { logo.classList.remove('logo-failed'); });
+    })();
+</script>
 <script>
   window.goatcounter = { path: function(p) { return location.host + p } }
 </script>

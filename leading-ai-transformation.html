@@ -296,8 +296,8 @@
         }
 
         .change-challenge {
-            background: #fff3cd;
-            border-left: 4px solid #ffc107;
+            background: var(--warm-white);
+            border-left: 4px solid var(--primary-red);
             padding: 35px;
             margin: 50px 0;
             border-radius: 0 12px 12px 0;
@@ -306,12 +306,12 @@
         .change-challenge h4 {
             font-family: var(--font-serif);
             font-size: 1.3rem;
-            color: #856404;
+            color: var(--deep-charcoal);
             margin-bottom: 20px;
         }
 
         .change-challenge p {
-            color: #856404;
+            color: var(--deep-charcoal);
             margin-bottom: 15px;
             line-height: 1.7;
         }
@@ -1061,6 +1061,13 @@
             });
         });
     </script>
+<script>
+    window.addEventListener('scroll', function() {
+        const bar = document.querySelector('.header') || document.querySelector('.navbar') || document.querySelector('nav');
+        if (!bar) return;
+        bar.style.boxShadow = window.scrollY > 50 ? '0 2px 20px rgba(0, 0, 0, 0.1)' : '0 2px 10px rgba(0, 0, 0, 0.05)';
+    });
+</script>
 <script>
   window.goatcounter = { path: function(p) { return location.host + p } }
 </script>
