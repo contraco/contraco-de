@@ -75,6 +75,7 @@ contraco publiziert auf vier Domains: [Englisch](https://contraco.net), [Deutsch
 - [Die KI-Verordnung sagt was, nicht wie](https://contraco.de/ki-agenten-kontrolle-ki-verordnung.html)
 - [Was der Betriebsrat bei KI mitbestimmt](https://contraco.de/ki-einfuehrung-betriebsrat.html)
 - [Die KI-Verordnung nach dem Digital-Omnibus](https://contraco.de/ki-verordnung-digital-omnibus.html)
+- [Know Your Agent: Vier Fragen an einen KI-Agenten](https://contraco.de/know-your-agent.html)
 - [KI-Transformation führen: Die menschliche Seite](https://contraco.de/leading-ai-transformation.html)
 - [Die Mandatsketten-Diagnostik](https://contraco.de/mandate-chain-diagnostic.html)
 - [KI-Organisationsdesign](https://contraco.de/organizational-design-ai.html)
