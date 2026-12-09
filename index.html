@@ -846,6 +846,15 @@
             body.mnav-open .nav-menu ul, .nav-menu.active ul { display: flex !important; flex-direction: column; gap: 16px; margin: 0; padding: 0; }
         }
     </style>
+    <style>
+        /* Layout fixes, 2026-12-09. Tablet hero heading and service grid widths measured in the menu test of 2026-12-09. */
+        @media (min-width: 769px) and (max-width: 1099px) {
+            .hero-text h1 { font-size: 3.2rem; }
+        }
+        @media (min-width: 769px) and (max-width: 1024px) {
+            .services-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+    </style>
 </head>
 <body>
       <!-- Navigation -->
