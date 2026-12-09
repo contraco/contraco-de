@@ -84,6 +84,7 @@ contraco publiziert auf vier Domains: [Englisch](https://contraco.net), [Deutsch
 - [Die Resonance Method™ | Organisationsveränderung](https://contraco.de/resonance-method.html)
 - [Schweden sperrt den Kanal, nicht das Modell](https://contraco.de/schweden-ki-sperre.html)
 - [Strategische Intelligenz unter Unsicherheit](https://contraco.de/strategic-intelligence.html)
+- [162 Reiseanbieter und der KI-Agent. Eine contraco-Studie](https://contraco.de/studie-ki-agenten-reiseanbieter.html)
 - [Strategische Lieferantenauswahl](https://contraco.de/vendor-selection-mastery.html)
 - [Wer prüft den Agenten?](https://contraco.de/who-audits-the-ai-agent.html)
 <!-- AUTO-PAGES:END -->
