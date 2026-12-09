@@ -143,6 +143,7 @@
 
     <style>
         :root {
+            --pure-white: #FFFFFF;
             --primary-red: #C00000;
             --deep-charcoal: #404040;
             --warm-white: #F8F6F3;
@@ -161,7 +162,7 @@
         body { font-family: var(--font-sans); line-height: 1.6; color: var(--deep-charcoal); background-color: var(--warm-white); -webkit-font-smoothing: antialiased; }
         .container { max-width: var(--container-max); margin: 0 auto; padding: 0 40px; }
 
-        .header { background: white; box-shadow: 0 2px 10px rgba(0,0,0,0.05); position: sticky; top: 0; z-index: 100; }
+        .header { background: var(--pure-white); box-shadow: 0 2px 10px rgba(0,0,0,0.05); position: sticky; top: 0; z-index: 100; }
         .header-content { display: flex; align-items: center; justify-content: space-between; padding: 16px 0; }
         .logo { display: flex; align-items: center; text-decoration: none; }
         .logo img { height: 36px; width: auto; }
@@ -178,15 +179,15 @@
         .lang-link:hover { color: var(--primary-red); background-color: var(--warm-white); }
         .lang-link.active { color: var(--primary-red); background-color: var(--warm-white); font-weight: 600; }
 
-        .hero-section { background: linear-gradient(135deg, var(--deep-charcoal) 0%, var(--deep-charcoal) 100%); color: white; padding: 80px 0 60px; }
-        .hero-badge { display: inline-block; background: var(--primary-red); color: white; padding: 6px 14px; border-radius: 20px; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; margin-bottom: 20px; }
+        .hero-section { background: linear-gradient(135deg, var(--deep-charcoal) 0%, var(--deep-charcoal) 100%); color: var(--pure-white); padding: 80px 0 60px; }
+        .hero-badge { display: inline-block; background: var(--primary-red); color: var(--pure-white); padding: 6px 14px; border-radius: 20px; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; margin-bottom: 20px; }
         .hero-title { font-family: var(--font-serif); font-size: clamp(1.8rem, 3.5vw, 2.8rem); font-weight: 600; line-height: 1.2; margin-bottom: 16px; max-width: 800px; }
         .hero-byline { font-size: 0.9rem; color: rgba(255,255,255,0.6); margin-bottom: 24px; }
         .article-meta { font-size: 0.85rem; color: rgba(255,255,255,0.5); margin-bottom: 24px; }
         .hero-excerpt { font-family: var(--font-serif); font-size: 1.2rem; line-height: 1.7; color: rgba(255,255,255,0.85); max-width: 720px; }
 
         .content-section { padding: 64px 0; }
-        .content-section.white { background: white; }
+        .content-section.white { background: var(--pure-white); }
         .content-section.gray { background: var(--warm-white); }
         .content-block { max-width: 720px; }
         .section-title { font-family: var(--font-serif); font-size: 1.75rem; font-weight: 600; color: var(--deep-charcoal); margin-bottom: 20px; line-height: 1.3; }
@@ -202,7 +203,7 @@
 
         /* Cluster navigation */
         .cluster-nav {
-            background: white;
+            background: var(--pure-white);
             border: 1px solid var(--warm-gray-light);
             border-radius: 8px;
             padding: 28px 32px;
@@ -219,18 +220,18 @@
         .cluster-nav li a { color: var(--primary-red); text-decoration: none; font-size: 0.95rem; font-weight: 500; }
         .cluster-nav li a:hover { text-decoration: underline; }
 
-        .cta-section { background: var(--primary-red); color: white; padding: 64px 0; text-align: center; }
+        .cta-section { background: var(--primary-red); color: var(--pure-white); padding: 64px 0; text-align: center; }
         .cta-section h2 { font-family: var(--font-serif); font-size: 2rem; font-weight: 600; margin-bottom: 16px; }
         .cta-section p { font-size: 1.1rem; color: rgba(255,255,255,0.9); max-width: 560px; margin: 0 auto 32px; line-height: 1.7; }
-        .cta-button { display: inline-flex; align-items: center; gap: 8px; background: white; color: var(--primary-red); padding: 14px 28px; border-radius: 6px; text-decoration: none; font-weight: 600; font-size: 1rem; transition: var(--transition-fast); }
-        .cta-button:hover { background: #D63E20; color: white; transform: translateY(-2px); }
+        .cta-button { display: inline-flex; align-items: center; gap: 8px; background: var(--pure-white); color: var(--primary-red); padding: 14px 28px; border-radius: 6px; text-decoration: none; font-weight: 600; font-size: 1rem; transition: var(--transition-fast); }
+        .cta-button:hover { background: #D63E20; color: var(--pure-white); transform: translateY(-2px); }
 
         .footer { background: var(--deep-charcoal); color: rgba(255,255,255,0.9); padding: 60px 0 30px; }
         .footer-content { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; margin-bottom: 40px; }
         .footer-links { display: flex; flex-wrap: wrap; gap: 20px; margin-bottom: 24px; }
         .footer-links a { color: rgba(255,255,255,0.8); text-decoration: none; transition: color 0.2s ease; font-size: 0.92rem; }
         .footer-links a:hover { color: var(--primary-red); }
-        .footer h4 { color: white; margin-bottom: 14px; font-family: var(--font-serif); }
+        .footer h4 { color: var(--pure-white); margin-bottom: 14px; font-family: var(--font-serif); }
         .footer p { color: rgba(255,255,255,0.8); margin-bottom: 8px; font-size: 0.92rem; }
         .footer-bottom { border-top: 1px solid rgba(255,255,255,0.2); padding-top: 26px; text-align: center; color: rgba(255,255,255,0.6); font-size: 0.85rem; }
         .footer-privacy-links { margin-bottom: 16px; }
@@ -239,7 +240,7 @@
 
         @media (max-width: 768px) {
             .container { padding: 0 20px; }
-            .nav-menu { display: none; flex-direction: column; position: absolute; top: 100%; left: 0; right: 0; background: white; padding: 20px; box-shadow: var(--shadow-medium); }
+            .nav-menu { display: none; flex-direction: column; position: absolute; top: 100%; left: 0; right: 0; background: var(--pure-white); padding: 20px; box-shadow: var(--shadow-medium); }
             .nav-menu.active { display: flex; }
             .nav-menu ul { flex-direction: column; gap: 16px; }
             .language-switcher { margin-left: 0; margin-top: 16px; }
@@ -332,18 +333,18 @@
                             <path d="M320 84 L320 100" stroke="var(--warm-gray-medium, #A8A5A0)" stroke-width="2" marker-end="url(#arrow)"/>
                             <!-- Layer 2: Control (highlighted) -->
                             <rect x="40" y="104" width="560" height="72" rx="6" fill="var(--primary-red, #C00000)"/>
-                            <text x="320" y="130" text-anchor="middle" font-size="14" font-weight="700" fill="white" font-family="Lato, sans-serif">Kontrollschicht</text>
+                            <text x="320" y="130" text-anchor="middle" font-size="14" font-weight="700" fill="var(--pure-white)" font-family="Lato, sans-serif">Kontrollschicht</text>
                             <text x="320" y="150" text-anchor="middle" font-size="11" fill="rgba(255,255,255,0.85)" font-family="Lato, sans-serif">Identität | Berechtigung | Policy | Audit | Abwicklung</text>
                             <text x="320" y="168" text-anchor="middle" font-size="10" fill="rgba(255,255,255,0.7)" font-family="Lato, sans-serif">neutral, system- und anbieterübergreifend</text>
                             <!-- Arrow -->
                             <path d="M320 180 L320 196" stroke="var(--warm-gray-medium, #A8A5A0)" stroke-width="2" marker-end="url(#arrow)"/>
                             <!-- Layer 3: Payment Rails -->
                             <rect x="40" y="200" width="268" height="56" rx="6" fill="var(--deep-charcoal, #404040)"/>
-                            <text x="174" y="224" text-anchor="middle" font-size="12" font-weight="600" fill="white" font-family="Lato, sans-serif">Zahlungsrails</text>
+                            <text x="174" y="224" text-anchor="middle" font-size="12" font-weight="600" fill="var(--pure-white)" font-family="Lato, sans-serif">Zahlungsrails</text>
                             <text x="174" y="242" text-anchor="middle" font-size="10" fill="rgba(255,255,255,0.7)" font-family="Lato, sans-serif">Visa / Mastercard / Lokal</text>
                             <!-- Layer 3: ERP -->
                             <rect x="332" y="200" width="268" height="56" rx="6" fill="var(--deep-charcoal, #404040)"/>
-                            <text x="466" y="224" text-anchor="middle" font-size="12" font-weight="600" fill="white" font-family="Lato, sans-serif">ERP / Buchungssystem</text>
+                            <text x="466" y="224" text-anchor="middle" font-size="12" font-weight="600" fill="var(--pure-white)" font-family="Lato, sans-serif">ERP / Buchungssystem</text>
                             <text x="466" y="242" text-anchor="middle" font-size="10" fill="rgba(255,255,255,0.7)" font-family="Lato, sans-serif">SAP / Warenwirtschaft</text>
                             <!-- Labels -->
                             <text x="16" y="58" text-anchor="end" font-size="9" fill="var(--deep-charcoal, #404040)" font-family="Lato, sans-serif" transform="rotate(-90, 16, 58)">Anwendungsschicht</text>

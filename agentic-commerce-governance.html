@@ -218,6 +218,7 @@
 
     <style>
         :root {
+            --pure-white: #FFFFFF;
             --primary-red: #C00000;
             --deep-charcoal: #404040;
             --warm-gray: #E5E2DD;
@@ -380,7 +381,7 @@
 
         .hero-badge {
             background: var(--primary-red);
-            color: white;
+            color: var(--pure-white);
             font-size: 0.8rem;
             font-weight: 600;
             letter-spacing: 1px;
@@ -423,7 +424,7 @@
         }
 
         .content-section.white {
-            background: white;
+            background: var(--pure-white);
         }
 
         /* Article content block */
@@ -470,7 +471,7 @@
         /* CTA Section */
         .cta-section {
             background: var(--deep-charcoal);
-            color: white;
+            color: var(--pure-white);
             text-align: center;
             padding: 80px 0;
         }
@@ -493,7 +494,7 @@
 
         .cta-button {
             background: var(--primary-red);
-            color: white;
+            color: var(--pure-white);
             padding: 15px 30px;
             border-radius: 5px;
             text-decoration: none;
@@ -541,7 +542,7 @@
         }
 
         .footer h4 {
-            color: white;
+            color: var(--pure-white);
             margin-bottom: 15px;
             font-family: var(--font-serif);
         }
@@ -612,10 +613,10 @@
         }
 
         /* Grafik und Beispieltabelle, ergänzt 2026-10-14 */
-        .figure-block { background: white; border: 1px solid var(--warm-gray-medium); border-radius: 8px; padding: 32px; margin: 36px 0 32px; overflow-x: auto; }
+        .figure-block { background: var(--pure-white); border: 1px solid var(--warm-gray-medium); border-radius: 8px; padding: 32px; margin: 36px 0 32px; overflow-x: auto; }
         .figure-caption { font-size: 0.88rem; color: var(--warm-gray-dark); text-align: center; margin-top: 16px; font-style: italic; }
         .example-table-wrap { margin: 32px 0 0; overflow-x: auto; }
-        .example-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; line-height: 1.6; color: var(--deep-charcoal); background: white; }
+        .example-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; line-height: 1.6; color: var(--deep-charcoal); background: var(--pure-white); }
         .example-table caption { caption-side: top; text-align: left; font-family: var(--font-serif); font-size: 1.15rem; font-weight: 600; margin-bottom: 12px; color: var(--deep-charcoal); }
         .example-table th, .example-table td { text-align: left; vertical-align: top; padding: 12px 14px; border-bottom: 1px solid var(--warm-gray-medium); }
         .example-table thead th { background: var(--warm-gray); font-size: 0.85rem; letter-spacing: 0.04em; text-transform: uppercase; }
@@ -782,18 +783,18 @@
                             <!-- Row 1: order of events -->
                             <text x="20" y="26" text-anchor="start" font-family="Lato, sans-serif" font-size="11" font-weight="600" style="fill: var(--deep-charcoal);">Ablauf</text>
                             <rect x="20" y="36" width="164" height="64" rx="6" style="fill: var(--deep-charcoal);"/>
-                            <text x="102.0" y="63" text-anchor="middle" font-family="Lato, sans-serif" font-size="13" font-weight="700" style="fill: white;">Ersteinrichtung</text>
-                            <text x="102.0" y="83" text-anchor="middle" font-family="Lato, sans-serif" font-size="10.5" font-weight="400" style="fill: white;">Konfiguration des Agenten</text>
+                            <text x="102.0" y="63" text-anchor="middle" font-family="Lato, sans-serif" font-size="13" font-weight="700" style="fill: var(--pure-white);">Ersteinrichtung</text>
+                            <text x="102.0" y="83" text-anchor="middle" font-family="Lato, sans-serif" font-size="10.5" font-weight="400" style="fill: var(--pure-white);">Konfiguration des Agenten</text>
                             <line x1="186" y1="68" x2="209" y2="68" style="stroke: var(--warm-gray-medium); stroke-width: 2;" marker-end="url(#acg-arr-fwd)"/>
-                            <rect x="212" y="36" width="164" height="64" rx="6" style="fill: white; stroke: var(--warm-gray-medium); stroke-width: 1;"/>
+                            <rect x="212" y="36" width="164" height="64" rx="6" style="fill: var(--pure-white); stroke: var(--warm-gray-medium); stroke-width: 1;"/>
                             <text x="294.0" y="63" text-anchor="middle" font-family="Lato, sans-serif" font-size="13" font-weight="700" style="fill: var(--deep-charcoal);">Rahmen</text>
                             <text x="294.0" y="83" text-anchor="middle" font-family="Lato, sans-serif" font-size="10.5" font-weight="400" style="fill: var(--deep-charcoal);">bei der Einrichtung gesetzt</text>
                             <line x1="378" y1="68" x2="401" y2="68" style="stroke: var(--warm-gray-medium); stroke-width: 2;" marker-end="url(#acg-arr-fwd)"/>
-                            <rect x="404" y="36" width="164" height="64" rx="6" style="fill: white; stroke: var(--warm-gray-medium); stroke-width: 1;"/>
+                            <rect x="404" y="36" width="164" height="64" rx="6" style="fill: var(--pure-white); stroke: var(--warm-gray-medium); stroke-width: 1;"/>
                             <text x="486.0" y="63" text-anchor="middle" font-family="Lato, sans-serif" font-size="13" font-weight="700" style="fill: var(--deep-charcoal);">Agent erklärt</text>
                             <text x="486.0" y="83" text-anchor="middle" font-family="Lato, sans-serif" font-size="10.5" font-weight="400" style="fill: var(--deep-charcoal);">innerhalb des Korridors</text>
                             <line x1="570" y1="68" x2="593" y2="68" style="stroke: var(--warm-gray-medium); stroke-width: 2;" marker-end="url(#acg-arr-fwd)"/>
-                            <rect x="596" y="36" width="164" height="64" rx="6" style="fill: white; stroke: var(--warm-gray-medium); stroke-width: 1;"/>
+                            <rect x="596" y="36" width="164" height="64" rx="6" style="fill: var(--pure-white); stroke: var(--warm-gray-medium); stroke-width: 1;"/>
                             <text x="678.0" y="63" text-anchor="middle" font-family="Lato, sans-serif" font-size="13" font-weight="700" style="fill: var(--deep-charcoal);">Transaktion</text>
                             <text x="678.0" y="83" text-anchor="middle" font-family="Lato, sans-serif" font-size="10.5" font-weight="400" style="fill: var(--deep-charcoal);">Vertragsschluss</text>
                             <!-- Attribution runs backwards -->
@@ -820,21 +821,21 @@
                             <path d="M294 270 L294 290 L102 290 L102 306" style="fill: none; stroke: var(--warm-gray-medium); stroke-width: 1.5; stroke-dasharray: 4 3;" marker-end="url(#acg-arr-fwd)"/>
                             <!-- Row 4: outside the frame -->
                             <rect x="20" y="310" width="164" height="76" rx="6" style="fill: var(--primary-red);"/>
-                            <text x="102.0" y="334" text-anchor="middle" font-family="Lato, sans-serif" font-size="12.5" font-weight="700" style="fill: white;">Außerhalb des Rahmens</text>
-                            <text x="102.0" y="354" text-anchor="middle" font-family="Lato, sans-serif" font-size="10.5" font-weight="400" style="fill: white;">menschliche Freigabe</text>
-                            <text x="102.0" y="370" text-anchor="middle" font-family="Lato, sans-serif" font-size="10.5" font-weight="400" style="fill: white;">zwingend</text>
+                            <text x="102.0" y="334" text-anchor="middle" font-family="Lato, sans-serif" font-size="12.5" font-weight="700" style="fill: var(--pure-white);">Außerhalb des Rahmens</text>
+                            <text x="102.0" y="354" text-anchor="middle" font-family="Lato, sans-serif" font-size="10.5" font-weight="400" style="fill: var(--pure-white);">menschliche Freigabe</text>
+                            <text x="102.0" y="370" text-anchor="middle" font-family="Lato, sans-serif" font-size="10.5" font-weight="400" style="fill: var(--pure-white);">zwingend</text>
                             <line x1="186" y1="348" x2="209" y2="348" style="stroke: var(--primary-red); stroke-width: 2;" marker-end="url(#acg-arr-fwd)"/>
-                            <rect x="212" y="310" width="164" height="76" rx="6" style="fill: white; stroke: var(--primary-red); stroke-width: 1.5;"/>
+                            <rect x="212" y="310" width="164" height="76" rx="6" style="fill: var(--pure-white); stroke: var(--primary-red); stroke-width: 1.5;"/>
                             <text x="294.0" y="334" text-anchor="middle" font-family="Lato, sans-serif" font-size="12.5" font-weight="700" style="fill: var(--deep-charcoal);">Gegenpartei</text>
                             <text x="294.0" y="354" text-anchor="middle" font-family="Lato, sans-serif" font-size="10.5" font-weight="400" style="fill: var(--deep-charcoal);">erstmalig,</text>
                             <text x="294.0" y="370" text-anchor="middle" font-family="Lato, sans-serif" font-size="10.5" font-weight="400" style="fill: var(--deep-charcoal);">Freigabe regelmäßig</text>
                             <text x="390.0" y="352" text-anchor="middle" font-family="Lato, sans-serif" font-size="10" font-weight="400" font-style="italic" style="fill: var(--deep-charcoal);">oder</text>
-                            <rect x="404" y="310" width="164" height="76" rx="6" style="fill: white; stroke: var(--primary-red); stroke-width: 1.5;"/>
+                            <rect x="404" y="310" width="164" height="76" rx="6" style="fill: var(--pure-white); stroke: var(--primary-red); stroke-width: 1.5;"/>
                             <text x="486.0" y="334" text-anchor="middle" font-family="Lato, sans-serif" font-size="12.5" font-weight="700" style="fill: var(--deep-charcoal);">Betrag</text>
                             <text x="486.0" y="354" text-anchor="middle" font-family="Lato, sans-serif" font-size="10.5" font-weight="400" style="fill: var(--deep-charcoal);">atypisch,</text>
                             <text x="486.0" y="370" text-anchor="middle" font-family="Lato, sans-serif" font-size="10.5" font-weight="400" style="fill: var(--deep-charcoal);">Freigabe regelmäßig</text>
                             <text x="582.0" y="352" text-anchor="middle" font-family="Lato, sans-serif" font-size="10" font-weight="400" font-style="italic" style="fill: var(--deep-charcoal);">oder</text>
-                            <rect x="596" y="310" width="164" height="76" rx="6" style="fill: white; stroke: var(--primary-red); stroke-width: 1.5;"/>
+                            <rect x="596" y="310" width="164" height="76" rx="6" style="fill: var(--pure-white); stroke: var(--primary-red); stroke-width: 1.5;"/>
                             <text x="678.0" y="334" text-anchor="middle" font-family="Lato, sans-serif" font-size="12.5" font-weight="700" style="fill: var(--deep-charcoal);">Vertrag</text>
                             <text x="678.0" y="354" text-anchor="middle" font-family="Lato, sans-serif" font-size="10.5" font-weight="400" style="fill: var(--deep-charcoal);">Dauerschuldverhältnis,</text>
                             <text x="678.0" y="370" text-anchor="middle" font-family="Lato, sans-serif" font-size="10.5" font-weight="400" style="fill: var(--deep-charcoal);">Freigabe regelmäßig</text>
