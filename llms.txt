@@ -61,6 +61,7 @@ contraco publiziert auf vier Domains: [Englisch](https://contraco.net), [Deutsch
 - [Fragen und Antworten zu Agentic Commerce und KI-Einführung](https://contraco.de/faq.html)
 - [Warum unter Europas ersten agentischen Käufen eine Reise war](https://contraco.de/first-agentic-purchase-travel.html)
 - [Agentic Commerce Framework: sechs Stufen](https://contraco.de/framework-agentic-commerce.html)
+- [Die gefälschte Registerrechnung und die Lücke in der neuen Zahlungsverordnung](https://contraco.de/gefaelschte-registerrechnung-erstattung.html)
 - [Neun Kennzahlen und eine Simulation](https://contraco.de/geo-kennzahlen.html)
 - [Impressum](https://contraco.de/impressum.html)
 - [contraco | KI-Strategie und Transformation](https://contraco.de/)
@@ -89,4 +90,5 @@ contraco publiziert auf vier Domains: [Englisch](https://contraco.net), [Deutsch
 - [162 Reiseanbieter und der KI-Agent. Eine contraco-Studie](https://contraco.de/studie-ki-agenten-reiseanbieter.html)
 - [Strategische Lieferantenauswahl](https://contraco.de/vendor-selection-mastery.html)
 - [Wer prüft den Agenten?](https://contraco.de/who-audits-the-ai-agent.html)
+- [Wie KI-Agenten in den Shop kommen](https://contraco.de/wie-ki-agenten-in-den-shop-kommen.html)
 <!-- AUTO-PAGES:END -->
