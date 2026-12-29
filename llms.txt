@@ -56,6 +56,7 @@ contraco publiziert auf vier Domains: [Englisch](https://contraco.net), [Deutsch
 - [Anbieterwechsel nach dem Data Act](https://contraco.de/data-act-anbieterwechsel.html)
 - [Der fehlende Satz](https://contraco.de/der-fehlende-satz.html)
 - [Die Buchung, die Sie nie gesehen haben](https://contraco.de/die-buchung-die-sie-nie-gesehen-haben.html)
+- [Der Digital Fairness Act und der KI-Agent](https://contraco.de/digital-fairness-act-ki-agenten.html)
 - [ROI der digitalen Transformation](https://contraco.de/digital-transformation-roi.html)
 - [Die Enrichment-Lücke im agentischen Handel](https://contraco.de/enrichment-luecke.html)
 - [Fragen und Antworten zu Agentic Commerce und KI-Einführung](https://contraco.de/faq.html)
